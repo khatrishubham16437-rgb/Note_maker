@@ -1,0 +1,16 @@
+{
+  "name": "project1_backend",
+  "version": "1.0.0",
+  "description": "this is my first backend project",
+  "license": "ISC",
+  "author": "shubham khatri",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ejs": "^5.0.2",
+    "express.js": "^1.0.0"
+  }
+}
